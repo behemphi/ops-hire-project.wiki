@@ -1,3 +1,7 @@
+This page is intended to show how I would go about documenting a procedure. Since Contrast maintains SOC2, my thinking was that this would be a useful thing to provide.
+
+---
+
 Because of the nature of the exercise, any bug I think I have found might really be improvements you hoped I would recognize and make.  So I am offering an opinion thus:
 
 * Use the `Enhancement` tag for ways to improve the project _before_ it is handed to the interviewee.  
