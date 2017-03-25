@@ -14,3 +14,4 @@ This is a simple task tracker to show how long things took me. It is intended to
 | Set up Github issues       | 30  | Figure out this was the way I wanted to proceed and document it         |
 | Set up Wiki                | 30  | Figure out how to organize wiki and write initial content.              |
 | Debug `vagrant up`         | 30  | Figure out the initial syntax error and make a pull request             |
+| Read Ansible Code          | 45  | Read through the code get a sense of things. Consider MySQL changes     |
