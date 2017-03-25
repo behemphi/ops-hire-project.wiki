@@ -1,1 +1,16 @@
-Welcome to the ops-hire-project wiki!
+Table of Contents:
+
+* Initial Impressions - Stream of conscious narration of how I worked through the project
+* Documentation of Github Issues - How I used Github Issues to facilitate communication and transparency
+* Commentary on the Exercise - Changes I made that don't really belong in a ticket
+
+# Time on Task
+
+This is a simple task tracker to show how long things took me. It is intended to help set other interviewee's expectations going forward.
+
+| Task                       | Min | Description                                                             |
+|----------------------------|:---:|-------------------------------------------------------------------------|
+| Install Ansible            | 60  | Install Ansible, debug some path issues and the like.                   |
+| Set up Github issues       | 30  | Figure out this was the way I wanted to proceed and document it         |
+| Set up Wiki                | 30  | Figure out how to organize wiki and write initial content.              |
+| Debug `vagrant up`         | 30  | Figure out the initial syntax error and make a pull request             |
