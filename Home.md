@@ -18,3 +18,5 @@ This is a simple task tracker to show how long things took me. It is intended to
 | Mysql Port, etc            | 120 | [See Issue](https://github.com/behemphi/ops-hire-project/issues/5)      |
 | fail2ban                   | 60  | Read up on fail2ban, grokked basic templates. [See Issue](https://github.com/behemphi/ops-hire-project/issues/8) |
 | Firewall                   | 120 | Add UFW rules to guests [See Issue](https://github.com/behemphi/ops-hire-project/issues/6) |
+| Apache to Nginx            | 90  | Looked for community code and how to use it. Found Galaxy. [See Issue](https://github.com/behemphi/ops-hire-project/issues/4) |
+| Apache to Nginx            | 90  | Used community roles for nginx and php-fpm to meet requirements[See Issue](https://github.com/behemphi/ops-hire-project/issues/4) |
